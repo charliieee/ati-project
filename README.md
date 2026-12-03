@@ -33,7 +33,7 @@ Scripts are run from the repository root in this order:
 The permutation test against marginal-preserving null data and the aggregated dimension-score sensitivity analysis are documented in the Supplementary Methods; both reuse the functions in `persona_clustering.py`.
 
 ### Data availability
-Individual-level data are not included in this repository. The study population is small (n = 57) and professionally identifiable; person-level footprint records, survey responses and the ID mapping are therefore not shared. An pseudonymised quantitative dataset `data/Overview_evaluation_cleaned.xlsx` generated during the digital footprint analysis was made publicly available.  
+Individual-level data are not included in this repository. The study population is small (n = 57) and professionally identifiable; person-level footprint records, survey responses and the ID mapping are therefore not shared. An pseudonymised quantitative dataset `data/Overview_evaluation_cleaned.xlsx` generated during the digital footprint analysis was made publicly available. The randomised ID are not equal to the ID in the interview. 
 
 Requests for further data access can be directed to the corresponding author and are subject to ethical approval.
 
