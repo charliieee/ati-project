@@ -16,7 +16,7 @@ This is the Supplementary Document `supplement_document.pdf` handed in when subm
 | S1 | Exploratory Cluster Analysis | with Supplementary Table S1 Codebook |
 | S2 | Stability Assessment | with Supplementary Figs. S1 Bootstrap-Stability, S2 MCA-Map and S3 Continuum; Supplementary Table S3 Stability metrics  |
 | S3 | Rule-based Classification Procedure | with Supplementary Table S2 Assignment rules, S4 Adjudication summary and S5 Type x Indicator prevalence, Supplementary Figs. S4 Heatmap |
-| S4 | GRAMMS Checklist | good Reporting of A Mixed Methods Stud, 6 item checklist to ensure transparent reporting of mixed methods research |
+| S4 | GRAMMS Checklist | good Reporting of A Mixed Methods Study, 6 item checklist to ensure transparent reporting of mixed methods research |
 | S5 | COREQ Reporting | consolidated criteria for reporting qualitative research, 32 item checklist for interviews and focus groups |
 | S6 | Survey Questions |supplementary information for type building in RQ1 |
 | S7 | Interview Guide |semi-structured interview to address RQ2 |
