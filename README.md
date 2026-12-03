@@ -4,9 +4,9 @@ This Repository is part of our Alan Turing PhD Enrichment Scheme Project 2026, a
 Version v1.0.2
 
 Analysis code for the persona component of:
-Mobilising Clinical AI Skills: A Mixed-Methods Evaluation of a National Medical Professional Upskilling Programme. Sophie Perret and Kathryn Woodward. [journal name], [year]. DOI: [tba]
+Mobilising Clinical AI Skills: A Mixed-Methods Evaluation of a National Medical Professional Upskilling Programme. Sophie Perret, Kathryn Woodward, Denise Bianco and Emma Karoune. [journal name], [year]. DOI: [tba]
 
-The study constructs a typology of post-fellowship professional profiles of all 57 alumni of the first three cohorts of the NHS Fellowship in Clinical AI, based on a systematic digital footprint analysis supplemented by an alumni survey. Type construction follows Kluge's four-stage model of empirically grounded type construction; the five resulting types are characterised as personas (Embedded Clinician, Academic Researcher, Public Communicator, Policy Shaper, Industry Mover).
+The study constructs a typology of post-fellowship professional profiles of all 57 alumni of the first three cohorts of the NHS Fellowship in Clinical AI, based on a systematic digital footprint analysis supplemented by an alumni survey. Type construction follows Kluge's four-stage model of empirically grounded type construction; the five resulting types are characterised as personas (Frontline Clinician, Academic Researcher, Public Communicator, Policy Shaper, Industry Mover).
 
 ## Supplementary Information in General
 This is the Supplementary Document `supplement_document.pdf` handed in when submitting the paper. 
