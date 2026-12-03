@@ -1,6 +1,7 @@
-# ati-project
+# ATI-Project
 Alumni Personas of the NHS Fellowship in Clinical AI - 
 This Repository is part of our Alan Turing PhD Enrichment Scheme Project 2026, affiliated with the Research Project Advancing Biomedical Data Science Careers (ABDC). 
+Version v1.0.2
 
 Analysis code for the persona component of:
 Mobilising Clinical AI Skills: A Mixed-Methods Evaluation of a National Medical Professional Upskilling Programme. Sophie Perret and Kathryn Woodward. [journal name], [year]. DOI: [tba]
